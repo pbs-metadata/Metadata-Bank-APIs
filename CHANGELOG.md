@@ -1,3 +1,7 @@
+## v1.4.6
+   * MBANK v1.4.6 - Postman collection - Added new boolean fields "PackageTrueTime & Dubbed" in Events, and FrameAccurateDuration for Manifestation entities
+   * MBANK v1.4.6 - Schema - Added new boolean fields PackageTrueTime & Dubbed for Event - Linear and VOD's POST, PUT schemas.
+   * MBANK v1.4.6 - Schema - Added new field FrameAccurateDuration for Manifestation's POST, PUT schemas.
 ## v1.4.3
    * MBANK v1.4.3 - Postman collection - Added new datetime field "GlobalOriginalReleaseDate" in Series, Season, Episode, Edit, Manifestation and Supplemental entities
    * MBANK v1.4.3 - Schema - Added new datetime field "GlobalOriginalReleaseDate" for Series, Season, Episode, Edit, Manifestation and Supplemental entities POST, PUT schemas.

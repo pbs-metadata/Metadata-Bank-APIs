@@ -1,7 +1,7 @@
 {
   "info": {
-    "_postman_id": "f21dd853-31a3-43ac-a703-5b0a10fb25c2",
-    "name": "Metadata-Bank-API-v1.4.3",
+    "_postman_id": "a0b25682-5188-4fcf-a6b8-166dcff7cece",
+    "name": "Metadata-Bank-API-v1.4.6",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "5890028"
   },
@@ -1743,7 +1743,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"ActualLength\": \"PT0H53M17S\",\n    \"ManifestationClass\": [\"HD\"],\n    \"ParentUID\": \"cid:org:pbs.org:Episode73\",\n    \"ReferentType\": \"TV\",\n    \"StructuralType\": \"Performance\",\n    \"Title\": \"Forsyte Saga; -Dev Smoke Test\",\n    \"GlobalOriginalReleaseDate\": \"2026-12-22T23:30:00Z\",\n    \"ContentIDList\": [\n        {\n            \"ContentID\": \"cid:org:pbs.orgPackageType:HD-Base\"\n        }\n    ],\n    \"UseWindowTermList\": [\n        {\n            \"Term\": \"2017-07-07T00:00:00/2018-08-08T00:00:00\"\n        },\n        {\n            \"Term\": \"2019-09-09T00:00:00/2020-10-20T00:00:00\"\n        }\n    ],\n    \"Audio\": {\n        \"ClosedCaption\": \"FR\",\n        \"AudioType\": \"Stereo\"\n    },\n    \"Video\": {\n        \"Vchip\": \"TV-PG-V\",\n        \"ei\": true,\n        \"HiDef\": \"1080i\"\n    },\n    \"EditIDList\": [\n        \"cid:org:pbs.org:Edit22551\",\n        \"cid:org:pbs.org:Edit22550\",\n        \"cid:org:pbs.org:Edit22552\"\n    ]\n}",
+              "raw": "{\n    \"ParentUID\": \"cid:org:pbs.org:Episode73\",\n    \"ReferentType\": \"TV\",\n    \"StructuralType\": \"Performance\",\n    \"Title\": \"Forsyte Saga; -Dev Smoke Test\",\n    \"ManifestationClass\": [\n        \"HD\"\n    ],\n    \"ActualLength\": \"PT0H53M17S\",\n    \"FrameAccurateDuration\": \"00:00:30;29\",\n    \"GlobalOriginalReleaseDate\": \"2026-12-22T23:30:00Z\",\n    \"ContentIDList\": [\n        {\n            \"ContentID\": \"cid:org:pbs.orgPackageType:HD-Base\"\n        }\n    ],\n    \"UseWindowTermList\": [\n        {\n            \"Term\": \"2017-07-07T00:00:00/2018-08-08T00:00:00\"\n        },\n        {\n            \"Term\": \"2019-09-09T00:00:00/2020-10-20T00:00:00\"\n        }\n    ],\n    \"Audio\": {\n        \"ClosedCaption\": \"FR\",\n        \"AudioType\": \"Stereo\"\n    },\n    \"Video\": {\n        \"Vchip\": \"TV-PG-V\",\n        \"ei\": true,\n        \"HiDef\": \"1080i\"\n    },\n    \"EditIDList\": [\n        \"cid:org:pbs.org:Edit22551\",\n        \"cid:org:pbs.org:Edit22550\",\n        \"cid:org:pbs.org:Edit22552\"\n    ]\n}",
               "options": {
                 "raw": {
                   "language": "text"
@@ -1785,7 +1785,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"Title\": \"P415368-035 HD-Base Curious George\",\n    \"GlobalOriginalReleaseDate\": \"2026-12-22T23:30:00Z\",\n    \"ManifestationClass\": [\n        \"HD\"\n    ],\n    \"EditIDList\": [\n        \"cid:org:pbs.org:Edit22549\",\n        \"cid:org:pbs.org:Edit22550\"\n    ],\n    \"AuditFields\": {\n        \"UpdatedBy\": \"9767676\"\n    }\n}",
+              "raw": "{\n    \"Title\": \"P415368-035 HD-Base Curious George\",\n    \"FrameAccurateDuration\": \"00:00:30;29\",\n    \"GlobalOriginalReleaseDate\": \"2026-12-22T23:30:00Z\",\n    \"ManifestationClass\": [\n        \"HD\"\n    ],\n    \"EditIDList\": [\n        \"cid:org:pbs.org:Edit22549\",\n        \"cid:org:pbs.org:Edit22550\"\n    ],\n    \"AuditFields\": {\n        \"UpdatedBy\": \"9767676\"\n    }\n}",
               "options": {
                 "raw": {
                   "language": "text"
@@ -2667,11 +2667,10 @@
                 {
                   "listen": "test",
                   "script": {
+                    "type": "text/javascript",
                     "exec": [
                       "tests[\"Status code is 201\"] = responseCode.code === 201;"
-                    ],
-                    "type": "text/javascript",
-                    "packages": {}
+                    ]
                   }
                 }
               ],
@@ -2685,7 +2684,12 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"ParentUID\": \"cid:org:pbs.org:Episode35696\",\n  \"ReferentType\": \"Linear\",\n  \"StructuralType\": \"Performance\",\n  \"SAP\": false,\n  \"DubbedLanguage\": \"en\",\n  \"SubtitledLanguage\": \"en\",\n  \"DviLanguage\": \"en\",\n  \"CommonCarriage\": 1,\n  \"Qualifier\": [\n    \"CC\"\n  ],\n  \"EventDate\": \"2027-12-03T11:24:01.486592\",\n  \"Linear\": {\n    \"PlayRun\": 1,\n    \"PlayDay\": 3,\n    \"PlayType\": \"Hard Feed (with rights)\",\n    \"ReleaseQualifier\": \"premiere\",\n    \"Duration\": \"1800\",\n    \"ProgramService\": {\n      \"ProviderSource\": \"SIXPBS\",\n      \"ProviderSourceName\": \"PBS\",\n      \"ProviderTimeZone\": \"EDT\"\n    },\n    \"AlternateEventIDList\": [\n      {\n        \"AlternateEventID\": \"cid:org:pbs.org:BroadView-007007007\"\n      }\n    ]\n  }\n}"
+                  "raw": "{\n  \"ParentUID\": \"cid:org:pbs.org:Episode35696\",\n  \"ReferentType\": \"Linear\",\n  \"StructuralType\": \"Performance\",\n  \"SAP\": false,\n  \"Dubbed\": false,\n  \"DubbedLanguage\": \"en\",\n  \"SubtitledLanguage\": \"en\",\n  \"DviLanguage\": \"en\",\n  \"CommonCarriage\": 1,\n  \"PackageTrueTime\": true,\n  \"Qualifier\": [\n    \"CC\"\n  ],\n  \"EventDate\": \"2027-12-03T11:24:01.486592\",\n  \"Linear\": {\n    \"PlayRun\": 1,\n    \"PlayDay\": 3,\n    \"PlayType\": \"Hard Feed (with rights)\",\n    \"ReleaseQualifier\": \"premiere\",\n    \"Duration\": \"1800\",\n    \"ProgramService\": {\n      \"ProviderSource\": \"SIXPBS\",\n      \"ProviderSourceName\": \"PBS\",\n      \"ProviderTimeZone\": \"EDT\"\n    },\n    \"AlternateEventIDList\": [\n      {\n        \"AlternateEventID\": \"cid:org:pbs.org:BroadView-007007007\"\n      }\n    ]\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
                 },
                 "url": {
                   "raw": "{{baseurl}}/event/linear",
@@ -2706,11 +2710,10 @@
                 {
                   "listen": "test",
                   "script": {
+                    "type": "text/javascript",
                     "exec": [
                       "tests[\"Status code is 200\"] = responseCode.code === 200;"
-                    ],
-                    "type": "text/javascript",
-                    "packages": {}
+                    ]
                   }
                 }
               ],
@@ -2724,7 +2727,12 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n    \"ParentUID\": \"cid:org:pbs.org:Episode23817\",\n    \"Linear\": {\n        \"PlayType\": \"Hard Feed (with rights)\",\n        \"ReleaseQualifier\": \"premiere\",\n        \"Duration\": \"1800\",\n        \"ProgramService\": {\n            \"ProviderSource\": \"500 - X\",\n            \"ProviderSourceName\": \"PBS\",\n            \"ProviderTimeZone\": \"EDT\"\n        }\n    },\n    \"ManifestationUID\": \"cid:org:pbs.org:Manifestation2612\",\n    \"ReferentType\": \"Linear\",\n    \"StructuralType\": \"Performance\",\n    \"SAP\": false,\n    \"DubbedLanguage\": \"sil\",\n    \"SubtitledLanguage\": \"en\",\n    \"DviLanguage\": \"wam\",\n    \"Qualifier\": [\n        \"CC\"\n    ],\n    \"EventDate\": \"2018-12-03T11:24:01.486592\"\n}"
+                  "raw": "{\n    \"ParentUID\": \"cid:org:pbs.org:Episode23817\",\n    \"Linear\": {\n        \"PlayType\": \"Hard Feed (with rights)\",\n        \"ReleaseQualifier\": \"premiere\",\n        \"Duration\": \"1800\",\n        \"ProgramService\": {\n            \"ProviderSource\": \"500 - X\",\n            \"ProviderSourceName\": \"PBS\",\n            \"ProviderTimeZone\": \"EDT\"\n        }\n    },\n    \"ManifestationUID\": \"cid:org:pbs.org:Manifestation2612\",\n    \"ReferentType\": \"Linear\",\n    \"StructuralType\": \"Performance\",\n    \"SAP\": false,\n    \"Dubbed\": false,\n    \"DubbedLanguage\": \"sil\",\n    \"SubtitledLanguage\": \"en\",\n    \"DviLanguage\": \"wam\",\n    \"PackageTrueTime\": true,\n    \"Qualifier\": [\n        \"CC\"\n    ],\n    \"EventDate\": \"2018-12-03T11:24:01.486592\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
                 },
                 "url": {
                   "raw": "{{baseurl}}/event/linear/cid:org:pbs.org:Event1863412",
@@ -2871,11 +2879,10 @@
                 {
                   "listen": "test",
                   "script": {
+                    "type": "text/javascript",
                     "exec": [
                       "tests[\"Status code is 201\"] = responseCode.code === 201;"
-                    ],
-                    "type": "text/javascript",
-                    "packages": {}
+                    ]
                   }
                 }
               ],
@@ -2889,7 +2896,12 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"ParentUID\": \"cid:org:pbs.org:Episode23818\",\n  \"ManifestationUID\": \"cid:org:pbs.org:Manifestation21172\",\n  \"ReferentType\": \"VOD\",\n  \"StructuralType\": \"Performance\",\n  \"SAP\": false,\n  \"DubbedLanguage\": \"en\",\n  \"SubtitledLanguage\": \"en\",\n  \"Qualifier\": [\n    \"CC\",\n    \"3D\",\n    \"Dubbed\"\n  ],\n  \"EventDate\": \"2021-03-10T12:00:00Z\",\n  \"VOD\": {\n    \"ReleaseQualifier\": \"Repeat\",\n    \"Duration\": \"1800\",\n    \"ProviderSource\": \"pbs.org\",\n    \"StartDateTime\": \"2007-04-14T14:00:00\",\n    \"EndDateTime\": \"2007-04-14T15:00:00\",\n    \"AlternateEventIDList\": [\n      {\n        \"AlternateEventID\": \"cid:org:pbs.org:BroadView-323242342\"\n      },\n      {\n        \"AlternateEventID\": \"cid:org:pbs.org:BroadView-64545324\"\n      }\n    ]\n  }\n}"
+                  "raw": "{\n  \"ParentUID\": \"cid:org:pbs.org:Episode23818\",\n  \"ManifestationUID\": \"cid:org:pbs.org:Manifestation21172\",\n  \"ReferentType\": \"VOD\",\n  \"StructuralType\": \"Performance\",\n  \"SAP\": false,\n  \"Dubbed\": false,\n  \"DubbedLanguage\": \"en\",\n  \"SubtitledLanguage\": \"en\",\n  \"PackageTrueTime\": true,\n  \"Qualifier\": [\n    \"CC\",\n    \"3D\",\n    \"Dubbed\"\n  ],\n  \"EventDate\": \"2021-03-10T12:00:00Z\",\n  \"VOD\": {\n    \"ReleaseQualifier\": \"Repeat\",\n    \"Duration\": \"1800\",\n    \"ProviderSource\": \"pbs.org\",\n    \"StartDateTime\": \"2007-04-14T14:00:00\",\n    \"EndDateTime\": \"2007-04-14T15:00:00\",\n    \"AlternateEventIDList\": [\n      {\n        \"AlternateEventID\": \"cid:org:pbs.org:BroadView-323242342\"\n      },\n      {\n        \"AlternateEventID\": \"cid:org:pbs.org:BroadView-64545324\"\n      }\n    ]\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
                 },
                 "url": {
                   "raw": "{{baseurl}}/event/vod",
@@ -2910,11 +2922,10 @@
                 {
                   "listen": "test",
                   "script": {
+                    "type": "text/javascript",
                     "exec": [
                       "tests[\"Status code is 200\"] = responseCode.code === 200;"
-                    ],
-                    "type": "text/javascript",
-                    "packages": {}
+                    ]
                   }
                 }
               ],
@@ -2928,7 +2939,12 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n    \"ParentUID\": \"cid:org:pbs.org:Episode23818\",\n    \"VOD\": {\n        \"ReleaseQualifier\": \"Repeat\",\n        \"Duration\": \"1800\",\n        \"ProviderSource\": \"pbs.org\"\n    },\n    \"ManifestationUID\": \"cid:org:pbs.org:Manifestation211172\",\n    \"ReferentType\": \"VOD\",\n    \"StructuralType\": \"Performance\",\n    \"SAP\": false,\n    \"DubbedLanguage\": \"en\",\n    \"SubtitledLanguage\": \"en\",\n    \"Qualifier\": [\n        \"CC\",\n        \"3D\",\n        \"Dubbed\"\n    ],\n    \"EventDate\": \"2018-12-03T11:24:01.486592\",\n     \"AuditFields\": {\n        \"UpdatedBy\": \"999999999\"\n    }\n}"
+                  "raw": "{\n    \"ParentUID\": \"cid:org:pbs.org:Episode23818\",\n    \"VOD\": {\n        \"ReleaseQualifier\": \"Repeat\",\n        \"Duration\": \"1800\",\n        \"ProviderSource\": \"pbs.org\"\n    },\n    \"ManifestationUID\": \"cid:org:pbs.org:Manifestation211172\",\n    \"ReferentType\": \"VOD\",\n    \"StructuralType\": \"Performance\",\n    \"SAP\": false,\n    \"Dubbed\": false,\n    \"DubbedLanguage\": \"en\",\n    \"SubtitledLanguage\": \"en\",\n    \"PackageTrueTime\": true,\n    \"Qualifier\": [\n        \"CC\",\n        \"3D\",\n        \"Dubbed\"\n    ],\n    \"EventDate\": \"2018-12-03T11:24:01.486592\",\n     \"AuditFields\": {\n        \"UpdatedBy\": \"999999999\"\n    }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
                 },
                 "url": {
                   "raw": "{{baseurl}}/event/vod/cid:org:pbs.org:Event1893606",
